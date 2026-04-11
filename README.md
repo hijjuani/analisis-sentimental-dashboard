@@ -13,6 +13,7 @@ Dashboard interactivo para analizar el sentimiento de titulares periodísticos e
 - **Tabla de titulares** filtrable por categoría y keyword, con gradiente de color
 - **Descarga en CSV** de los titulares filtrados
 
+![image alt](https://github.com/hijjuani/analisis-sentimental-dashboard/blob/f096137bc30e20f3dd607bf0055540240664c68d/Dashboard%20Image%20Demo.jpg)
 ---
 
 ## 🧠 Teoría
